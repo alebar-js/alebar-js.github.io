@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  --page: #ffffff;
+  --panel: #edf4f6;
+  --ink: #10252e;
+  --soft: #48606b;
+  --rule: #cbd9de;
+  --blue: #087ea4;
+  --link: #066987;
+  --on-blue: #ffffff;
+  --deep: #0b4a60;
+  --coral: #fa8072;
+  --slope-far: #c9c6e3;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0d1a20;
+    --panel: #14262e;
+    --ink: #e6eff2;
+    --soft: #a3b8c1;
+    --rule: #2b424c;
+    --blue: #4fb8d9;
+    --link: #6cc7e4;
+    --on-blue: #0b1a20;
+    --deep: #0c5068;
+    --coral: #d9675a;
+    --slope-far: #4a4672;
+  }
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-rule: var(--rule);
+  --color-blue: var(--blue);
+  --color-link: var(--link);
+  --color-on-blue: var(--on-blue);
+  --color-deep: var(--deep);
+  --color-coral: var(--coral);
+  --color-slope-far: var(--slope-far);
+  --font-sans: var(--font-instrument), system-ui, sans-serif;
+  --font-code: var(--font-inconsolata), ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+  }
+  body {
+    background: var(--page);
+    color: var(--ink);
+  }
+  :focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 3px;
+  }
+  button {
+    cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+  .typed {
+    animation: type 0.6s steps(22) both;
+    animation-delay: var(--delay, 0s);
+  }
+  @keyframes type {
+    from {
+      clip-path: inset(0 100% 0 0);
+    }
+    to {
+      clip-path: inset(0 -5% 0 0);
+    }
+  }
+}
