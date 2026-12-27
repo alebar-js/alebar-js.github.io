@@ -170,14 +170,19 @@ function Card({
           <h3 className="text-2xl font-bold leading-tight">{project.title}</h3>
           <p className="mt-2 leading-normal">{project.text}</p>
           <p className="mt-auto pt-3 font-code leading-snug">{project.stack.join(", ")}</p>
-          {project.link && (
-            <a
-              href={project.link.href}
-              draggable={false}
-              className="mt-2 flex min-h-11 items-center self-start font-semibold underline underline-offset-4 focus-visible:outline-current"
-            >
-              {project.link.label}
-            </a>
+          {project.links && (
+            <div className="mt-2 flex flex-wrap gap-x-6">
+              {project.links.map(({ label, href }) => (
+                <a
+                  key={href}
+                  href={href}
+                  draggable={false}
+                  className="flex min-h-11 items-center font-semibold underline underline-offset-4 focus-visible:outline-current"
+                >
+                  {label}
+                </a>
+              ))}
+            </div>
           )}
         </div>
       </motion.article>

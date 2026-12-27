@@ -105,8 +105,8 @@ export default function Home() {
           </h1>
           <div className="mt-10 sm:ml-16">
             <p className="max-w-[36rem] text-xl leading-relaxed text-soft">
-              I’m a software engineer at FloQast, previously at American
-              Express. I also design and build products for freelance clients.
+              I’m a software engineer who likes owning the whole problem, from the
+              first sketch to the system running in production.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-4 min-[360px]:gap-x-7">
               <a
