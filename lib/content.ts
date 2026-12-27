@@ -17,15 +17,15 @@ export const contact = {
 export const highlights = [
   {
     figure: "60–90%",
-    text: "faster core page loads for FloQast Enterprise clients with large datasets",
+    text: "faster core page loads for enterprise clients with large datasets",
   },
   {
     figure: "8 apps",
-    text: "at American Express adopted the design system I built",
+    text: "adopted the design system I built",
   },
   {
     figure: "5+ apps",
-    text: "moved to TypeScript while I led frontend development at American Express",
+    text: "moved to TypeScript while I led frontend development",
   },
 ];
 
@@ -76,7 +76,7 @@ export type Project = {
   stack: string[];
   look: "blue" | "coral" | "violet" | "ink";
   art: "calendar" | "cubes" | "layout" | "code";
-  link?: { label: string; href: string };
+  links?: { label: string; href: string }[];
 };
 
 export const projects: Project[] = [
@@ -93,10 +93,10 @@ export const projects: Project[] = [
     stack: ["Next.js", "Three.js", "OAuth 2.0"],
     look: "ink",
     art: "cubes",
-    link: {
-      label: "Source on GitHub",
-      href: "https://github.com/alebar-js/wrapp3d",
-    },
+    links: [
+      { label: "Live site", href: "https://wrapp3d.vercel.app/" },
+      { label: "Source on GitHub", href: "https://github.com/alebar-js/wrapp3d" },
+    ],
   },
   {
     title: "The Agency",
@@ -111,10 +111,9 @@ export const projects: Project[] = [
     stack: ["Next.js", "TypeScript", "Motion"],
     look: "violet",
     art: "code",
-    link: {
-      label: "Source on GitHub",
-      href: "https://github.com/alebar-js/alebar-js.github.io",
-    },
+    links: [
+      { label: "Source on GitHub", href: "https://github.com/alebar-js/alebar-js.github.io" },
+    ],
   },
 ];
 
